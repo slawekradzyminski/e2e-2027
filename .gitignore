@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# e2e reports, traces and artifacts
+.e2e/
+
+# Training stack checked out by CI
+.stack/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+.claude/
+.idea/
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "name": "test-automation-in-practice-e2e-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A TypeScript e2e suite for validating the API and UI layers of the local gateway-first training stack",
+  "scripts": {
+    "test": "e2e run",
+    "test:api": "e2e run tests/api",
+    "test:ui": "e2e run tests/ui",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "e2e",
+    "testing",
+    "typescript",
+    "automation"
+  ],
+  "license": "ISC",
+  "engines": {
+    "node": ">=24.8 <25"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.18.0-beta.2",
+    "@types/node": "24.19.5",
+    "e2e": "0.27.0-beta.2",
+    "typescript": "7.1.2"
+  }
+}
